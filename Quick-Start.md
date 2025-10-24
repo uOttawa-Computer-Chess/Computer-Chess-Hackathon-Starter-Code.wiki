@@ -33,6 +33,8 @@ def smoke_test_token():
     H = {"Authorization": f"Bearer {TOKEN}"}
     me = requests.get("https://lichess.org/api/account", headers=H).json()
     print("Logged in as:", me["username"])
+
+smoke_test_token()
 ```
 
 Afterwards see the homemady.py file for sample chess engine classes, for which you will subclass your own, namely from the MinimalEngine class from the LichessBot/lib/engine_wrapper.py file. 
