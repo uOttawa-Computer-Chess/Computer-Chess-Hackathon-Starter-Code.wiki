@@ -17,7 +17,7 @@ Lichess Connection:
 You can run a quick smoke test in a sample python file as in:
 
 From the command line:
-export lichess_token = "YOUR_TOKEN"
+```export lichess_token = "YOUR_TOKEN"```
 
 In a test_token.py file run:
 ```
